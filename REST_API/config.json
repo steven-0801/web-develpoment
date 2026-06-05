@@ -1,0 +1,10 @@
+{
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": true,
+    "data_file": "data/products.json",
+    "upload_folder": "uploads",
+    "max_upload_size_mb": 16,
+    "api_title": "Product API Service",
+    "api_version": "1.0.0"
+}

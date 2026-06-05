@@ -1,0 +1,7 @@
+{
+    "app_title": "数据看板",
+    "app_subtitle": "上传数据，自动生成可视化分析报告",
+    "default_sample": "data/sample_sales.csv",
+    "theme": "light",
+    "chart_colors": ["#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd"]
+}
